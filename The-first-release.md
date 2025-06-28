@@ -1,7 +1,7 @@
 Today I finally know how to upload huge files to Github and I happended to fix most of bugs (mainly because of the update of the saltymod. It changed its old itemnNames). So it's the first release for the Github!
 #Then lets see what have I done XD.
 Nothing is quicker than strating with the questbook! For now, I basically finished the first page. It could be seen as the *part 0* because it is about things that you should know *before* you strat entering the world! However, it is also the *clue* running through the whole main line.
-The quest line for part 0:
+here is the quest line for part 0:
 
 ![image](https://github.com/user-attachments/assets/c290eb9b-1d18-42da-8be7-420a7e6aec72)
 
