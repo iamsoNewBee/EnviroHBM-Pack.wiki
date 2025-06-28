@@ -1,6 +1,7 @@
 Today I finally know how to upload huge files to Github and I happended to fix most of bugs (mainly because of the update of the saltymod. It changed its old itemNames). So it's the first release for the Github!
-
 Then lets see what have I done XD.
+
+The Part 0: Know Yourself
 ======================================
 
 The quest line
