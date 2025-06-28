@@ -16,7 +16,7 @@ The part 0 is called Get to Know Yourself. As you can see, it is individed into 
 
 Works for Compatibility 
 -----------------------
-As we must concern about Hydration and Temperture,and so on, every item and block have been specially designed via *CustomProperties* flies. For exsample, mushroom soup could raise your body tempture and restore moisture now. And you will be thirsty if eating too much bread. Stand on the ice made you feel cold while magma block on the contrary. I have tried my best to made every items and blocks (mods or vanilla) effects you in a reasonable way. Although there may be omissions, most of them have been completed (I will keep making repairs at any time in the future).
+As we must concern about Hydration and Temperture, and so on, every item and block have been specially designed via *CustomProperties* flies. For exsample, mushroom soup could raise your body tempture and restore moisture now. And you will be thirsty if eating too much bread. Stand on the ice made you feel cold while magma block on the contrary. I have tried my best to made every items and blocks (mods or vanilla) effects you in a reasonable way. Although there may be omissions, most of them have been completed (I will keep making repairs at any time in the future).
 How's it look like:
 
 ![image](https://github.com/user-attachments/assets/0225d9fe-cf93-4ff1-85ff-78eb3fde6ed7)
