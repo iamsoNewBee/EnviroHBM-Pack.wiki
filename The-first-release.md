@@ -7,7 +7,7 @@ The Part 0: Know Yourself
 The quest line
 --------------
 
-Nothing is quicker than strating with the questbook! For now, I basically finished the first page. It could be seen as the *part 0* because it is about things that you should know *before* you strat entering the world! However, it is also the *clue* running through the whole main line.
+Nothing is quicker than starting with the questbook! For now, I basically finished the first page. It could be seen as the *part 0* because it is about things that you should know *before* you strat entering the world! However, it is also the *clue* running through the whole main line.
 here is the quest line for part 0:
 
 ![image](https://github.com/user-attachments/assets/c290eb9b-1d18-42da-8be7-420a7e6aec72)
