@@ -5,5 +5,5 @@ The quest line for part 0:
 
 ![image](https://github.com/user-attachments/assets/c290eb9b-1d18-42da-8be7-420a7e6aec72)
 
-The part 0 is called Know Yourself. As you can see, it is individed into 7 parts, which are the things you should concern during all your playtime! They are Tempture, Hydration, Air Quality, Sanity, Somnus, Inventory, Nutrition and your Backhand! Pretty complex, right? Dont worry, they are just *what you think*. With the quest line, you could quickly get to understand and live easier and better with the development of technology.
+The part 0 is called Know Yourself. As you can see, it is individed into 7 parts, which are the things you should concern during all your playtime! They are Tempture, Hydration, Air Quality, Sanity, Somnus, Inventory, Nutrition and your Backhand! Pretty complex, right? Dont worry, they are  *what they should be*. They are just in the line with reality and with the quest line, you could quickly get to understand and live easier and better with the development of technology.
 
