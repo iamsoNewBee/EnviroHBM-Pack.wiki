@@ -44,6 +44,7 @@ Yeah, as the update of the saltymod, they changed every itemNames! So I have spe
 
 Meanwhile, to prevent you from relying too much on one *universal food*, I added SOL for balance. Dont worry, it's the carrot version. So You won't be negatively affected by picky eating.
 
+
 These abrove are actually what I shoud say in today's *changelog*. However, this version is not the *first version*. I had done a lot works for it without changlogs. So I said something that *belongs to the old one* XD. In the next version, I will try to compat those  *Compressed Block* with the spoiling system. For this, I plan to make a simple Mod which add something like a store room where those compressed blocks could be placed (To keep them from expiring). And of course, keep writing the quest line! The part 1 is about the beautiful and brand-new world. Please look forward :).
 
 
