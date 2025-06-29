@@ -1,5 +1,5 @@
-Today I finally know how to upload huge files to Github and I happended to fix most of bugs (mainly because of the update of the saltymod. It changed its old itemNames). So it's the first release for the Github!
-Then lets see what have I done XD.
+Today I finally know how to upload huge files to Github and I happended to fix most of bugs (mostly because of the update of the saltymod. It changed its old itemNames). So it's the first release for the Github!
+Lets see what have I done XD.
 
 The Part 0: Know Yourself
 ======================================
@@ -7,8 +7,8 @@ The Part 0: Know Yourself
 The Quest Line
 --------------
 
-Nothing is quicker than starting with the questbook! For now, I basically finished the first page. It could be seen as the *part 0* because it is about things that you should know *before* you strat entering the world! At the same time, it is also the *clue* running through the whole main line.
-here is the quest line for part 0:
+Nothing is quicker than starting with the questbook! For now, I basically finished the first page, which could be seen as the *part 0* because it is about things that you should know *before* entering the world! At the same time, it is also the *clue* running through the whole main line.
+Here is the quest line for part 0:
 
 ![image](https://github.com/user-attachments/assets/3c883c11-4e9b-4e59-86f6-6b444b20a3a9)
 
