@@ -7,7 +7,7 @@ The Part 0: Know Yourself
 The Quest Line
 --------------
 
-Nothing is quicker than starting with the questbook! For now, I basically finished the first page, which could be seen as the *part 0* because it is about things that you should know *before* entering the world! At the same time, it is also the *clue* running through the whole main process.
+Nothing is quicker than starting with the questbook! For now, I basically finished the first page, which could be seen as the *part 0* because it is about things that you should know *before* you enter the world! At the same time, it is also the *clue* running through the whole main process.
 Here is the quest line for part 0:
 
 ![image](https://github.com/user-attachments/assets/3c883c11-4e9b-4e59-86f6-6b444b20a3a9)
